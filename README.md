@@ -7,7 +7,7 @@
 PC installed with SCILAB. 
 
 # PROGRAM: 
-
+```
 clc;
 clear;
 close;
@@ -46,7 +46,7 @@ H_dB = 20 * log10(H);
 plot(w_freq, H_dB);
 xtitle('Magnitude Response', 'Normalized Frequency', 'Magnitude (dB)');
 xgrid(1);
-
+```
 # OUTPUT: 
 
 <img width="1917" height="896" alt="image" src="https://github.com/user-attachments/assets/7d2ca304-2f79-44b8-9878-7304063e4ec3" />
