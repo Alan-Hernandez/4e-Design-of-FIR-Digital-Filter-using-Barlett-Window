@@ -62,7 +62,7 @@ Thus design of low pass FIR digital filter using-Barlett-Window waveforms were p
 PC installed with SCILAB. 
 
 # PROGRAM: 
-
+```
 clc;
 clear;
 close;
@@ -101,7 +101,7 @@ H_dB = 20 * log10(H);
 plot(w_freq, H_dB);
 xtitle('Magnitude Response', 'Normalized Frequency', 'Magnitude (dB)');
 xgrid(1);
-
+```
 # OUTPUT: 
 
 <img width="1917" height="892" alt="image" src="https://github.com/user-attachments/assets/1a64c050-6dda-4430-a636-005c0abd109a" />
@@ -116,7 +116,7 @@ Thus design of HIGH pass FIR digital filter using-Barlett-Window waveforms were 
 PC installed with SCILAB. 
 
 # PROGRAM: 
-
+```
 clc;
 clear;
 close;
@@ -156,7 +156,7 @@ H_dB = 20 * log10(H);
 plot(w_freq, H_dB);
 xtitle('Magnitude Response', 'Normalized Frequency', 'Magnitude (dB)');
 xgrid(1);
-
+```
 # OUTPUT: 
 
 <img width="1917" height="893" alt="image" src="https://github.com/user-attachments/assets/5c3be2f2-5a40-451d-bcc4-857984187395" />
@@ -171,7 +171,7 @@ Thus design of BAND pass FIR digital filter using-Barlettr-Window waveforms were
 PC installed with SCILAB. 
 
 # PROGRAM: 
-
+```
 clc;
 clear;
 close;
@@ -211,7 +211,7 @@ H_dB = 20 * log10(H);
 plot(w_freq, H_dB);
 xtitle('Magnitude Response', 'Normalized Frequency', 'Magnitude (dB)');
 xgrid(1);
-
+```
 # OUTPUT: 
 
 <img width="1917" height="890" alt="image" src="https://github.com/user-attachments/assets/43930cc9-4a21-483e-bc06-5fb3036461f6" />
